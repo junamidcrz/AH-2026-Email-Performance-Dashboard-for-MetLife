@@ -13,5 +13,5 @@ This project features an email performance dashboard developed using Adobe Analy
 Improved campaign performance visibility through centralized reporting, simplified monitoring of email engagement, and supported data-driven marketing decisions.
 
 ## Dashboard Preview
-<img width="1733" height="704" alt="AH_Email_Performance_Overview" src="https://github.com/user-attachments/assets/cd1a9f9a-9c6d-4b44-8259-75752eb6535c" />
-<img width="1724" height="702" alt="Campaign_Performance_Breakdown" src="https://github.com/user-attachments/assets/e64d8719-2e56-4f45-9486-1c0887983578" />
+<img width="1733" height="704" alt="01_AH_Email_Performance_Overview" src="https://github.com/user-attachments/assets/34e7c283-5d83-40a0-bd73-b1b8a35c19d6" />
+<img width="1724" height="702" alt="02_Campaign_Performance_Breakdown" src="https://github.com/user-attachments/assets/ccc2ccef-e13f-40d7-a865-1e788933bc61" />
